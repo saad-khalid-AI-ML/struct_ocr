@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+
+input/
+models/
+weights/
+step_*/
+
